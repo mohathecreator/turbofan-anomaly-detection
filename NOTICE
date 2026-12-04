@@ -1,0 +1,15 @@
+# Data notice
+
+The files in this folder are, or are derived from, the **C-MAPSS FD001** turbofan engine degradation data set.
+
+- **Origin:** simulated run-to-failure data created by the NASA Ames Prognostics Center of Excellence.
+- **Source:** NASA Prognostics Data Repository, NASA Ames Research Center, Moffett Field, CA. Entry: "Turbofan Engine Degradation Simulation".
+  https://www.nasa.gov/Intelligent-Systems-Division/Discovery-and-Systems-Health/Pcoe/Pcoe-Data-Set-Repository/
+- **Reference:** A. Saxena, K. Goebel, D. Simon, N. Eklund, "Damage Propagation Modeling for Aircraft Engine Run-to-Failure Simulation", Proceedings of the 1st International Conference on Prognostics and Health Management (PHM08), Denver, CO, October 2008.
+
+## Terms
+
+- The data is not covered by the MIT license of this repository. The repository owner makes no ownership claim on it.
+- The data is used at your own risk. The repository states that neither NASA nor the data donators assume liability for use of the data or of any system developed with it.
+- This project is independent. NASA does not endorse it.
+- Anyone who reuses the data must check the current terms on the NASA source page.
